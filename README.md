@@ -6,74 +6,30 @@
 
 ## Projects
 
-### La7ek 7alak
-**Good deals don't last. Catch them in time.**
+**La7ek 7alak** (private repository)<br>
+Local store offers in one place, matched to your interests and location. I built every customer-facing screen and connected it to the API.
 
-A mobile app that brings local store offers into one place, matched to your interests and location: 24-hour stories, longer promotions, and a map to explore them.
+**Zamakan** (in development)<br>
+My own idea for a student marketplace: hand in what you no longer use, earn points, and spend them on what you need next.
 
-<img src="la7ek-7alak.png" alt="La7ek 7alak app design: interests, home and story screens" width="700" />
-
-*App design in Figma*
-
-**My part:** I built every customer-facing screen and connected it to the API, from choosing interests to discovering offers, following stores, and exploring the map.
-
-*Private repository*
-
-`Flutter` `Cubit` `Dio` `REST API` `Clean Architecture`
-
-### Zamakan (in development)
-**What one student no longer needs, another is looking for.**
-
-My own idea for a student marketplace. Students hand in items they no longer use, earn points, and spend them on what they need next.
-
-`Flutter`
-
-### [To-Do App](https://github.com/MarahAlmaqadma/to_do_app)
-**A small app, built properly.**
-
-Add your tasks, get reminded on time, and keep everything saved on your phone, even offline.
-
-`Flutter` `Hive` `Local Notifications`
+**[To-Do App](https://github.com/MarahAlmaqadma/to_do_app)**<br>
+A task manager that works offline and reminds you on time.
 
 ## Tech Stack
 
-**Mobile Development**
-
 ![Flutter](https://img.shields.io/badge/Flutter-B0042E?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-B0042E?style=for-the-badge&logo=dart&logoColor=white)
-
-**State Management and Architecture**
-
 ![Bloc / Cubit](https://img.shields.io/badge/Bloc_%2F_Cubit-F5F5F5?style=for-the-badge)
 ![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-F5F5F5?style=for-the-badge)
-![OOP](https://img.shields.io/badge/OOP-F5F5F5?style=for-the-badge)
-
-**Backend Integration and Storage**
-
-![REST APIs](https://img.shields.io/badge/REST_APIs-B0042E?style=for-the-badge)
-![Dio](https://img.shields.io/badge/Dio-B0042E?style=for-the-badge)
-![Hive](https://img.shields.io/badge/Hive-B0042E?style=for-the-badge)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F5F5F5?style=for-the-badge&logo=git&logoColor=B0042E)
-![GitHub](https://img.shields.io/badge/GitHub-F5F5F5?style=for-the-badge&logo=github&logoColor=B0042E)
-![Postman](https://img.shields.io/badge/Postman-F5F5F5?style=for-the-badge&logo=postman&logoColor=B0042E)
+![REST APIs](https://img.shields.io/badge/REST_APIs-F5F5F5?style=for-the-badge)
+![Dio](https://img.shields.io/badge/Dio-F5F5F5?style=for-the-badge)
+![Hive](https://img.shields.io/badge/Hive-F5F5F5?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-B0042E?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-B0042E?style=for-the-badge&logo=postman&logoColor=white)
 
 ## Training and Education
 
-**Mobile Application Development with AI, Avatar** (110 hours, in progress)
-
-Mobile development, freelancing, and career mentoring. By GlocalShift and Abdulla Al Ghurair Foundation.
-
-**CodeMap 3, TAQAT** (144 hours)
-
-Built mobile apps in a team, with hands-on work in API integration and app architecture.
-
-**Modern Software Engineering with AI, NetLoopers** (30 hours)
-
-Software engineering practices, development workflows, and AI-assisted development.
-
-**Bachelor's in AI Engineering** (in progress)
-
-Coursework includes Python and C++.
+- **Mobile Application Development with AI**, Avatar (110 hours, in progress)
+- **CodeMap 3**, TAQAT (144 hours)
+- **Modern Software Engineering with AI**, NetLoopers (30 hours)
+- **Bachelor's in AI Engineering** (in progress)
