@@ -11,6 +11,10 @@
 
 A mobile app that brings local store offers into one place, matched to your interests and location: 24-hour stories, longer promotions, and a map to explore them.
 
+<img src="la7ek-7alak.png" alt="La7ek 7alak app design: interests, home and story screens" width="700" />
+
+*App design in Figma*
+
 **My part:** I built every customer-facing screen and connected it to the API, from choosing interests to discovering offers, following stores, and exploring the map.
 
 *Private repository*
