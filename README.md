@@ -8,7 +8,7 @@
 
 <img src="card-la7ek-7alak.png" width="812" alt="La7ek 7alak (private repository): local store offers in one place, matched to your interests and location. I built every customer-facing screen and connected it to the API. Flutter, Cubit, Dio, REST API." />
 
-<img src="card-zamakan.png" width="400" alt="Zamakan (in development): my own idea for a student marketplace. Hand in what you no longer use, earn points, and spend them on what you need next. Flutter." /> <a href="https://github.com/MarahAlmaqadma/to_do_app"><img src="card-todo.png" width="400" alt="To-Do App: a task manager that works offline and reminds you on time. Flutter, Hive, Notifications. View code." /></a>
+<img src="card-zamakan.png" width="812" alt="Zamakan (in development): my own idea for a student marketplace. Hand in what you no longer use, earn points, and spend them on what you need next. Flutter." />
 
 ## Tech Stack
 
